@@ -1,0 +1,2 @@
+
+let a=process.argv.slice(2);if(a.length==0){console.log("");process.exit(0)}let first=a[0],ans="",i,j,sub,com;for(i=0;i<first.length;i++)for(j=i+1;j<=first.length;j++)sub=first.slice(i,j),com=a.every(s=>s.includes(sub)),com&&sub.length>ans.length&&(ans=sub);console.log(ans);
